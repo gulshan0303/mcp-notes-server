@@ -241,7 +241,4 @@ This project is intended to provide hands-on practice with:
 -   Separating MCP-facing functions from internal helper functions
 -   Persisting application data locally
 
-## License
 
-No license has been specified yet. Add a `LICENSE` file before
-presenting this repository as open source.
